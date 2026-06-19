@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+.toggle-icon{
+    display: none;
+}
+.toggle{
+    display: none;
+    position: absolute;
+    right: 2rem;
+    top: 60px;
+    height: 0;
+    width: 300px;
+    background: rgba(54, 60, 145, 0.178);
+    backdrop-filter: blur(30px);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: height 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.toggle.open{
+    height: 400px;
+}
+.toggle ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.toggle ul li{
+    padding: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 4px;
+}
+.toggle ul li::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: #22c55e;
+  transition: width 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.toggle ul li:hover::after {
+  width: 100%;
+}
+.toggle button{
+    background-color: #22c55e;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #F5F7FA;
+    width: 100%;
+    height: 40px;
+    border-radius: 10%;
+    cursor: pointer;
+    transition: 0.8s;
+}
+.toggle button:hover{
+    background-color: #F5F7FA;
+    color: #22c55e;
+    border: 1px solid;
+}
+.log{
+    color: #22c55e;
+}
+.gen{
+    padding: 10px 50px;
+    margin: 0;
+}
+.Navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar_text ul{
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    font-size: 18px;
+    color: #263238;
+}
+.navbar_text ul li{
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 4px;
+}
+.navbar_text ul li::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: #22c55e;
+  transition: width 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.navbar_text ul li:hover::after {
+  width: 100%;
+}
+.navbar_btn{
+    font-weight: 550;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 16px;
+    color: #28CB8B;
+}
+.navbar_btn ul li{
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+    padding-bottom: 4px;
+}
+.navbar_btn ul li::after{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background-color: #22c55e;
+    transition: width 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.navbar_btn ul li:hover::after {
+  width: 100%;
+}
+.navbar_btn button{
+    background-color: #22c55e;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #F5F7FA;
+    width: 80px;
+    height: 40px;
+    border-radius: 10%;
+    cursor: pointer;
+    transition: 0.8s;
+}
+.navbar_btn button:hover{
+    background-color: #F5F7FA;
+    color: #22c55e;
+    border: 1px solid;
+}
+
+@media (max-width:1024px) {
+    .gen{
+    padding: 20px 40px;
+    margin: 0;
+    }
+    .navbar_text ul{
+        font-size: 17px;
+    }
+}
+@media (max-width:800px) {
+    .gen{
+    padding: 20px 20px;
+    margin: 0;
+    }
+    .navbar_text ul{
+        font-size: 14px;
+    }
+    .navbar_btn{
+        font-size: 14px;
+    }
+    .navbar_btn button{
+        width: 60px;
+        height: 30px;
+        font-size: 14px;
+    }
+}
+@media (max-width:700px) {
+    .navbar_text{
+        display: none;
+    }
+    .navbar_btn{
+        display: none;
+    }
+    .toggle-icon{
+        display: block;
+        cursor: pointer;
+    }
+    .toggle{
+        display: block;
+    }
+}
