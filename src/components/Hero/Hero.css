@@ -1,0 +1,111 @@
+.gen{
+    padding: 20px 90px;
+    margin: 0;
+}
+.heroSection{
+    height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.heroText{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.heroText h1{
+    font-size: 60px;
+}
+.heroText span{
+    color: green;
+}
+.heroText p{
+    color: gray;
+}
+.btn{
+    background-color: green;
+    width: 90px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10%;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.heroImg{
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+.heroImg img{
+    width: 60%;
+}
+
+@media (max-width:1024px) {
+    .gen{
+    padding: 20px 60px;
+    }
+    .heroSection{
+        height: 80vh;
+    }
+    .heroText{
+        gap: 15px; 
+    }
+    .heroText h1{
+        font-size: 50px;
+    }
+}
+@media (max-width:800px){
+    .gen{
+    padding: 20px 40px;
+    }
+    .heroSection{
+        height: 70vh;
+    }
+    .heroText{
+        gap: 10px;
+    }
+    .heroText h1{
+        font-size: 40px;
+    }
+    .heroText p{
+        font-size: 12px;
+    }
+    .btn{
+        width: 70px;
+        height: 30px;
+        font-size: 12px;
+    }
+}
+@media (max-width:700px){
+
+    .heroSection{
+        flex-direction: column;
+        height: 50vh;
+    }
+    .heroText{
+        text-align: center;
+    }
+    .heroText h1{
+    font-size: 50px;
+    }
+    .heroText p{
+        font-size: 14px;
+    }
+    .reg{
+        display: flex;
+        justify-content: center;
+    }
+    .btn{
+        width: 90px;
+        height: 40px;
+        font-size: 13px;
+    }
+    .heroImg{
+        display: none;
+    }
+}
