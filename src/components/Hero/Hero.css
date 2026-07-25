@@ -82,7 +82,9 @@
     }
 }
 @media (max-width:700px){
-
+    .gen{
+    padding: 20px 20px;
+    }
     .heroSection{
         flex-direction: column;
         height: 50vh;
