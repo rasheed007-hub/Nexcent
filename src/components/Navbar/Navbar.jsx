@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './Navbar.css'
-import Logo from '../../assets/Images/logo (7).png'
+import Logo from '../../assets/Images/Logo (7).png'
 import toggle from '../../assets/Images/Burger.png'
 
 const Navbar = () => {
